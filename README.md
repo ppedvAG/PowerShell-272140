@@ -42,9 +42,11 @@ KursRepository zu Kurs PowerShell - Grundkurs automatisierte Administration der 
     ```
 - Sortieren
 - Messen
-- Selektiert
+- Selektieren
 - Konvertieren
     - CSV
     - JSON
     - XML
+- Exportieren
+- Filtern
     
