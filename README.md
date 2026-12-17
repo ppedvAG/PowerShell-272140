@@ -49,4 +49,11 @@ KursRepository zu Kurs PowerShell - Grundkurs automatisierte Administration der 
     - XML
 - Exportieren
 - Filtern
+- Aufzählen
+- Schleifen
+- Verzweigung
+- Pipeline2
+- Variablen2
+- Skriptsicherheit
+- Scripting
     
